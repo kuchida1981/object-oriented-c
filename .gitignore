@@ -1,0 +1,11 @@
+# Build directories
+build/
+out/
+
+# Editor / OS artifacts
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+compile_commands.json
