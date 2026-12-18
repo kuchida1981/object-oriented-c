@@ -27,3 +27,4 @@ target_include_directories(ooc_test_harness INTERFACE
 enable_testing()
 
 add_subdirectory(partial)
+add_subdirectory(full)
